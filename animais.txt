@@ -1,0 +1,4 @@
+CACHORRO;C001;Thor;3;;Grande
+GATO;G001;Mia;2;;Siamesa
+CACHORRO;C002;Bolinha;5;Maria Silva;Pequeno
+GATO;G002;Tom;1;;Cinza
